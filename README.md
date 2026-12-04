@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1392-longest-happy-prefix) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0647-palindromic-substrings](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
