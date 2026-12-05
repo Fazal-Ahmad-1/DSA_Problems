@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1392-longest-happy-prefix) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0394-decode-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
