@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1882-process-tasks-using-servers) |
+| [2256-minimum-average-difference](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2256-minimum-average-difference) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -208,4 +209,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [2256-minimum-average-difference](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
