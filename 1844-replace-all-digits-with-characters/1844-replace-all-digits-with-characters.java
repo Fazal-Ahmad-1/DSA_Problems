@@ -8,7 +8,7 @@ class Solution {
             sb.append(s.charAt(i));
             else{
             char ch=s.charAt(i-1);
-            int idx=Integer.valueOf(s.charAt(i)+"");
+            int idx=Integer.valueOf(s.charAt(i)-'0');
             char nc=alpha[ch-'a'+idx];
             sb.append(nc);
             }
