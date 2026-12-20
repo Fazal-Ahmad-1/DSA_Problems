@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1882-process-tasks-using-servers) |
+| [2104-sum-of-subarray-ranges](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2256-minimum-average-difference) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0394-decode-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [2256-minimum-average-difference](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2256-minimum-average-difference) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
