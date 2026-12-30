@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1392-longest-happy-prefix) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2223-sum-of-scores-of-built-strings) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/1882-process-tasks-using-servers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2256-minimum-average-difference) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0424-longest-repeating-character-replacement) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Trie
@@ -235,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Fazal-Ahmad-1/DSA_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
