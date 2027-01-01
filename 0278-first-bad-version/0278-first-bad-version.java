@@ -8,7 +8,6 @@ public class Solution extends VersionControl {
             int m=l+(r-l)/2;
             boolean p=isBadVersion(m-1);
             boolean c=isBadVersion(m);
-            boolean nx=isBadVersion(m+1); 
             if(c==true && p==false)
             return m;
             else if(c==true && p==true)
